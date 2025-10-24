@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LUMINA | Beranda</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="font-sans text-gray-700">
+
+    <!-- Navbar -->
+    <header class="bg-rose-100 shadow-md sticky top-0 z-50">
+      <nav class="container mx-auto flex justify-between items-center p-4">
+        <h1 class="text-2xl font-bold text-pink-700">LUMINA</h1>
+        <ul class="hidden md:flex gap-6 font-medium">
+          <li><a href="index.html" class="text-sky-700 font-bold">Beranda</a></li>
+          <li><a href="artikel.html" class="hover:text-sky-700">Artikel</a></li>
+          <li><a href="layanan.html" class="hover:text-sky-700">Layanan</a></li>
+          <li><a href="komunitas.html" class="hover:text-sky-700">Komunitas</a></li>
+          <li><a href="tentang.html" class="hover:text-sky-700">Tentang Kami</a></li>
+          <li><a href="kontak.html" class="hover:text-sky-700">Kontak</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative h-[80vh] flex items-center justify-center text-center text-white"
+             style="background-image: url('images/background.jpg'); background-size: cover; background-position: center;">
+      <div class="bg-black/50 absolute inset-0"></div>
+      <div class="relative z-10 max-w-2xl">
+        <h2 class="text-4xl font-bold mb-4">Bersama Dukung Anak Berkebutuhan Khusus</h2>
+        <p class="text-lg mb-6">Mewujudkan pendidikan inklusif dan lingkungan yang ramah untuk setiap anak.</p>
+        <div class="flex justify-center gap-4 flex-wrap">
+          <a href="artikel.html" class="bg-sky-700 text-white px-6 py-3 rounded-lg shadow hover:bg-sky-800">
+            Pelajari Lebih Lanjut
+          </a>
+          <a href="layanan.html" class="bg-emerald-600 text-white px-6 py-3 rounded-lg shadow hover:bg-emerald-700">
+            Temukan Layanan
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-sky-800 text-white py-6 mt-16">
+      <div class="container mx-auto text-center">
+        © 2025 LUMINA. Semua Hak Dilindungi.
+      </div>
+    </footer>
+
+  </body>
+</html>
